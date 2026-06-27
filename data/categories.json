@@ -1,0 +1,32 @@
+{
+  "evcil_kedi": {
+    "label_tr": "Evcil Kedi",
+    "description": "Ev ortamında yaşayan, melez veya yerli ev kedileri.",
+    "icon": "🏠",
+    "diet_extra": ["Ev ortamına uygun dengeli mama", "Günde 2 öğün düzenli beslenme", "Temiz su kabı"]
+  },
+  "tekir_sarman": {
+    "label_tr": "Tekir / Sarman",
+    "description": "Çizgili (tekir) veya turuncu/ kızıl tüylü (sarman) ev kedileri.",
+    "icon": "🐯",
+    "diet_extra": ["Tekir/Sarman kediler için standart yetişkin mama", "Tüy döküm döneminde ek omega-3", "Kuru + yaş mama karışımı"]
+  },
+  "cins_kedi": {
+    "label_tr": "Cins Kediler",
+    "description": "Belirli bir ırka ait, soy kütüğü tanınan safkan kediler.",
+    "icon": "👑",
+    "diet_extra": ["Irka özel premium mama", "Veteriner onaylı ırk formülü", "Düzenli sağlık kontrolü ile beslenme planı"]
+  },
+  "yaban_kedisi": {
+    "label_tr": "Yaban Kedisi",
+    "description": "Vahşi kökenli veya yaban kedisi özellikleri taşıyan türler.",
+    "icon": "🌲",
+    "diet_extra": ["Yüksek protein, az tahıl", "Çiğ et diyeti (uzman gözetiminde)", "Av instinktine uygun beslenme"]
+  },
+  "kedigiller": {
+    "label_tr": "Kedigiller",
+    "description": "Felidae (kedigiller) familyasına ait tüm kedi türleri.",
+    "icon": "🦁",
+    "diet_extra": ["Etçil beslenme düzeni", "Yüksek taurin ve protein", "Doğal avcı diyeti prensipleri"]
+  }
+}

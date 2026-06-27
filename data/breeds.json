@@ -1,0 +1,226 @@
+{
+  "Abyssinian": {
+    "category": "cins_kedi",
+    "name_tr": "Habeş Kedisi",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Yüksek proteinli kuru mama", "Yaş mama (günde 1 öğün)", "Tavuk ve balık bazlı protein kaynakları"],
+    "life_stage_diet": {
+      "yavru": "Yavru kedilere özel DHA ve taurin içeren mama",
+      "yetiskin": "Orta kalori, aktif kediler için formül",
+      "yasli": "Düşük fosfor, böbrek dostu yaş mama"
+    }
+  },
+  "Bengal": {
+    "category": "yaban_kedisi",
+    "name_tr": "Bengal Kedisi",
+    "avg_age_years": 13,
+    "typical_age_range": [10, 15],
+    "weight_kg_adult": [4.0, 7.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Yüksek protein mama", "Çiğ et diyeti (veteriner kontrolünde)", "Bol taze su"],
+    "life_stage_diet": {
+      "yavru": "Büyüme dönemi yüksek protein formülü",
+      "yetiskin": "Aktif yaşam için enerji yoğun mama",
+      "yasli": "Eklem destekli, hafif sindirim formülü"
+    }
+  },
+  "Birman": {
+    "category": "cins_kedi",
+    "name_tr": "Kutsal Burma Kedisi",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [3.0, 6.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Orta protein mama", "Yaş mama takviyesi", "Taurin takviyeli beslenme"],
+    "life_stage_diet": {
+      "yavru": "Yavru Burma kedisi formülü",
+      "yetiskin": "Tüy sağlığı için omega-3 içeren mama",
+      "yasli": "Hafif, kolay sindirilen yaş mama"
+    }
+  },
+  "Bombay": {
+    "category": "cins_kedi",
+    "name_tr": "Bombay Kedisi",
+    "avg_age_years": 13,
+    "typical_age_range": [11, 15],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Dengeli kuru mama", "Yaş mama", "Düşük karbonhidrat beslenme"],
+    "life_stage_diet": {
+      "yavru": "Yavru kedilere özel mama",
+      "yetiskin": "Kilo kontrol formülü (iç mekan)",
+      "yasli": "Böbrek ve kalp sağlığı formülü"
+    }
+  },
+  "British Shorthair": {
+    "category": "cins_kedi",
+    "name_tr": "British Shorthair",
+    "avg_age_years": 15,
+    "typical_age_range": [12, 17],
+    "weight_kg_adult": [4.0, 8.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Kilo kontrol mama", "Düşük kalorili yaş mama", "L-carnitine içeren formül"],
+    "life_stage_diet": {
+      "yavru": "Kontrollü büyüme formülü",
+      "yetiskin": "Obezite önleyici mama",
+      "yasli": "Eklem ve kalp destekli yaş mama"
+    }
+  },
+  "Egyptian Mau": {
+    "category": "yaban_kedisi",
+    "name_tr": "Mısır Mau Kedisi",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Yüksek protein mama", "Çiğ gıda takviyesi", "Bol su tüketimi"],
+    "life_stage_diet": {
+      "yavru": "Aktif yavru formülü",
+      "yetiskin": "Enerji yoğun mama",
+      "yasli": "Hafif protein, sindirim dostu"
+    }
+  },
+  "Maine Coon": {
+    "category": "cins_kedi",
+    "name_tr": "Maine Coon",
+    "avg_age_years": 13,
+    "typical_age_range": [10, 15],
+    "weight_kg_adult": [5.5, 11.0],
+    "health_checkups": { "yavru": 5, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Büyük ırk formülü", "Eklem destekli mama", "Yüksek protein ve omega-3"],
+    "life_stage_diet": {
+      "yavru": "Büyük ırk yavru büyüme formülü",
+      "yetiskin": "Eklem sağlığı (glukozamin) içeren mama",
+      "yasli": "Kalp sağlığı (taurin) odaklı formül"
+    }
+  },
+  "Persian": {
+    "category": "cins_kedi",
+    "name_tr": "İran Kedisi (Persian)",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Tüy yumağı önleyici mama", "Yaş mama (günlük)", "Yüksek lif içerikli beslenme"],
+    "life_stage_diet": {
+      "yavru": "Yavru Persian tüy gelişim formülü",
+      "yetiskin": "Hairball control kuru mama",
+      "yasli": "Nefes ve sindirim dostu yumuşak mama"
+    }
+  },
+  "Ragdoll": {
+    "category": "cins_kedi",
+    "name_tr": "Ragdoll",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 17],
+    "weight_kg_adult": [4.5, 9.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Orta protein mama", "Yaş mama takviyesi", "Büyük ırk formülü"],
+    "life_stage_diet": {
+      "yavru": "Yavaş büyüme destek formülü",
+      "yetiskin": "İç mekan, düşük aktivite formülü",
+      "yasli": "Böbrek dostu, düşük mineral"
+    }
+  },
+  "Russian Blue": {
+    "category": "cins_kedi",
+    "name_tr": "Rus Mavi Kedisi",
+    "avg_age_years": 15,
+    "typical_age_range": [13, 17],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Yüksek kaliteli protein", "Dengeli mineral içerik", "Yaş mama"],
+    "life_stage_diet": {
+      "yavru": "Standart yavru formülü",
+      "yetiskin": "Hassas sindirim formülü",
+      "yasli": "Hafif, yaş mama ağırlıklı"
+    }
+  },
+  "Siamese": {
+    "category": "cins_kedi",
+    "name_tr": "Siyam Kedisi",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [2.5, 5.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 2 },
+    "diet": ["Yüksek protein mama", "Aktif kedi formülü", "Bol taze su"],
+    "life_stage_diet": {
+      "yavru": "Enerji yoğun yavru formülü",
+      "yetiskin": "Yüksek metabolizma destekli mama",
+      "yasli": "Kilo koruma, sindirim dostu"
+    }
+  },
+  "Sphynx": {
+    "category": "cins_kedi",
+    "name_tr": "Sfenks Kedisi",
+    "avg_age_years": 13,
+    "typical_age_range": [10, 15],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Yüksek kalori mama", "Sık öğün (günde 3-4)", "Yağ takviyeli beslenme"],
+    "life_stage_diet": {
+      "yavru": "Yüksek kalori yavru formülü",
+      "yetiskin": "Termoregülasyon için ekstra kalori",
+      "yasli": "Kolay sindirilen, yüksek enerji yaş mama"
+    }
+  },
+  "American Shorthair": {
+    "category": "evcil_kedi",
+    "name_tr": "Amerikan Kısa Tüylü",
+    "avg_age_years": 15,
+    "typical_age_range": [12, 17],
+    "weight_kg_adult": [3.5, 6.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 1, "yasli": 2 },
+    "diet": ["Dengeli kuru mama", "Kilo kontrol formülü", "Yaş mama takviyesi"],
+    "life_stage_diet": {
+      "yavru": "Genel yavru formülü",
+      "yetiskin": "Standart yetişkin mama",
+      "yasli": "Böbrek ve idrar yolu sağlığı formülü"
+    }
+  },
+  "Exotic Shorthair": {
+    "category": "cins_kedi",
+    "name_tr": "Exotic Shorthair",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [3.0, 6.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Tüy yumağı kontrol mama", "Yaş mama", "Persian benzeri formül"],
+    "life_stage_diet": {
+      "yavru": "Yavru exotic formülü",
+      "yetiskin": "Hairball önleyici mama",
+      "yasli": "Yumuşak, kolay çiğnenen yaş mama"
+    }
+  },
+  "Himalayan": {
+    "category": "cins_kedi",
+    "name_tr": "Himalayan",
+    "avg_age_years": 14,
+    "typical_age_range": [12, 16],
+    "weight_kg_adult": [3.0, 5.5],
+    "health_checkups": { "yavru": 4, "yetiskin": 2, "yasli": 3 },
+    "diet": ["Persian tipi mama", "Tüy bakım formülü", "Yaş mama"],
+    "life_stage_diet": {
+      "yavru": "Yavru Himalayan formülü",
+      "yetiskin": "Renk ve tüy sağlığı formülü",
+      "yasli": "Solunum dostu, hafif mama"
+    }
+  },
+  "default": {
+    "category": "evcil_kedi",
+    "name_tr": "Ev Kedisi (Melez)",
+    "avg_age_years": 14,
+    "typical_age_range": [10, 16],
+    "weight_kg_adult": [3.0, 6.0],
+    "health_checkups": { "yavru": 4, "yetiskin": 1, "yasli": 2 },
+    "diet": ["Dengeli kuru mama", "Yaş mama takviyesi", "Taze su", "Veteriner onaylı ödül maması"],
+    "life_stage_diet": {
+      "yavru": "0-12 ay: Yavru kedilere özel mama",
+      "yetiskin": "1-7 yaş: Yetişkin kedi formülü",
+      "yasli": "7+ yaş: Yaşlı kedi (senior) formülü"
+    }
+  }
+}

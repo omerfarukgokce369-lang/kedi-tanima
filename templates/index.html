@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kedi Tanıma — Yaş & Beslenme Analizi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="bg-pattern"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon" aria-hidden="true">🐱</span>
+        <div>
+          <h1>Kedi Tanıma</h1>
+          <p class="tagline">Fotoğraf yükle, ırkını öğren, yaşını ve beslenmesini keşfet</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="upload-section card">
+      <div class="upload-zone" id="uploadZone">
+        <input type="file" id="fileInput" accept="image/*" hidden>
+        <div class="upload-content">
+          <div class="upload-icon" aria-hidden="true">📷</div>
+          <h2>Kedi Fotoğrafı Yükle</h2>
+          <p>Sürükle-bırak veya tıklayarak seç</p>
+          <p class="upload-hint">PNG, JPG, WEBP — en fazla 16 MB</p>
+          <button type="button" class="btn btn-primary" id="selectBtn">Dosya Seç</button>
+        </div>
+        <div class="upload-preview hidden" id="uploadPreview">
+          <img id="previewImg" alt="Önizleme">
+          <div class="preview-actions">
+            <button type="button" class="btn btn-secondary" id="cancelBtn">İptal</button>
+            <button type="button" class="btn btn-primary" id="analyzeBtn">
+              <span class="btn-text">Analiz Et</span>
+              <span class="spinner hidden" id="analyzeSpinner"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="alert hidden" id="alertBox" role="alert"></div>
+    </section>
+
+    <section class="results-section">
+      <div class="results-header">
+        <h2>Tespit Edilen Kediler</h2>
+        <div class="controls">
+          <label for="categoryFilter">Grup:</label>
+          <select id="categoryFilter">
+            <option value="">Tüm gruplar</option>
+            <option value="evcil_kedi">🏠 Evcil Kedi</option>
+            <option value="tekir_sarman">🐯 Tekir / Sarman</option>
+            <option value="cins_kedi">👑 Cins Kediler</option>
+            <option value="yaban_kedisi">🌲 Yaban Kedisi</option>
+            <option value="kedigiller">🦁 Kedigiller</option>
+          </select>
+          <label for="sortSelect">Sırala:</label>
+          <select id="sortSelect">
+            <option value="uploaded_at-desc">En yeni önce</option>
+            <option value="uploaded_at-asc">En eski önce</option>
+            <option value="age-desc">Yaşa göre (büyükten küçüğe)</option>
+            <option value="age-asc">Yaşa göre (küçükten büyüğe)</option>
+            <option value="breed-asc">Irka göre (A-Z)</option>
+            <option value="category-asc">Gruba göre (A-Z)</option>
+            <option value="weight-desc">Kiloya göre (ağırdan hafife)</option>
+            <option value="weight-asc">Kiloya göre (hafiften ağıra)</option>
+            <option value="health-desc">Sağlık kontrolüne göre</option>
+            <option value="confidence-desc">Güven skoruna göre</option>
+            <option value="avg_age-desc">Ort. yaşam süresine göre</option>
+          </select>
+          <button type="button" class="btn btn-ghost" id="clearAllBtn">Tümünü Temizle</button>
+        </div>
+      </div>
+
+      <div class="stats-bar hidden" id="statsBar">
+        <div class="stat">
+          <span class="stat-value" id="statCount">0</span>
+          <span class="stat-label">Kedi</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="statAvgAge">—</span>
+          <span class="stat-label">Ort. Tahmini Yaş</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="statTopBreed">—</span>
+          <span class="stat-label">En Sık Irk</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="statTopCategory">—</span>
+          <span class="stat-label">Baskın Grup</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="statAvgWeight">—</span>
+          <span class="stat-label">Ort. Kilo</span>
+        </div>
+      </div>
+
+      <div class="cat-grid" id="catGrid">
+        <div class="empty-state" id="emptyState">
+          <span class="empty-icon" aria-hidden="true">🐾</span>
+          <p>Henüz kedi eklenmedi.</p>
+          <p class="empty-hint">Yukarıdan bir fotoğraf yükleyerek başlayın.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Yapay zeka destekli kedi ırk tanıma · Yaş tahminleri görsel analize dayalıdır, veteriner teşhisi yerine geçmez.</p>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
